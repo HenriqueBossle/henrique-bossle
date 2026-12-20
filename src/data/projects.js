@@ -32,7 +32,7 @@ const projects = [
         description: "Site oficial de Fabián Mariotti feito em React JS, para apresentar os projetos, livros e o Circo Mariotti.",
         image: fabianmariotti,
         fullDescription: "Atualização de um site antigo em Wordpress para um novo site institucional feito com React JS, utilizando React i18next para oferecer suporte aos idiomas português e espanhol. O projeto foi publicado na hospedagem da SAN Internet com gerenciamento pelo cPanel. Criado para divulgar o trabalho do artista, escritor e recreacionista Fabián Roberto Mariotti.",
-        techs: ["React", "SanInternet"],
+        techs: ["React", "SAN Internet"],
         deploy: "https://fabianmariotti.com/"
     },
     {

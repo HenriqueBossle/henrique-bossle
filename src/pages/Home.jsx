@@ -153,7 +153,7 @@ function Home() {
               <a className="btn btn--secondary" href="https://github.com/HenriqueBossle" target="_blank" rel="noreferrer">
                 GitHub
               </a>
-              <a className="btn btn--outline" href="../Henrique-Bossle-Desenvolvedor-Full-Stack-profile.pdf" target="_blank">
+              <a className="btn btn--outline" href="../Henrique-Bossle-Desenvolvedor-FullStack (1).pdf" target="_blank">
                 Meu Curriculo 
               </a>
             </div>
@@ -179,14 +179,14 @@ function Home() {
           <h2 className="section-title">Sobre mim</h2>
           <div className="about-card">
             <div className="about-card__column">
-              <p className="p-text">Me chamo Henrique Gonçalves Bossle, sou estudante de Análise e Desenvolvimento de Sistemas e, atualmente, estou no 5º semestre do curso.</p>
-              <p className="p-text">Tenho como principais tecnologias PHP e Laravel para desenvolvimento de APIs, regras de negócio, autenticação, CRUDs e aplicações seguindo padrões como MVC. No frontend, utilizo principalmente React, JavaScript, HTML, CSS, Bootstrap e Tailwind CSS para criar interfaces dinâmicas e integradas às APIs.</p>
-              <p className="p-text">Atualmente, estou me aprofundando no desenvolvimento Full Stack com PHP, Laravel e React, buscando aprimorar minhas habilidades na construção de sistemas completos, seguros e bem estruturados.</p>
+              <p className="p-text">Meu nome é Henrique Gonçalves Bossle, sou estudante de Análise e Desenvolvimento de Sistemas na ULBRA, atualmente cursando o 5º semestre. Sou apaixonado por tecnologia e programação e tenho como objetivo atuar como desenvolvedor Full Stack, participando da criação de aplicações web completas, desde a estruturação do backend até o desenvolvimento de interfaces modernas e responsivas.</p>
+              <p className="p-text">Realizo trabalhos como freelancer, desenvolvendo aplicações e sites utilizando React.js e Laravel, além de atuar na manutenção e atualização de blogs e sites com PHP e WordPress. Essas experiências me proporcionaram contato com demandas reais, desafios técnicos e diferentes necessidades de projetos web.</p>
+              <p className="p-text">No backend, trabalho principalmente com PHP e Laravel, desenvolvendo APIs REST, regras de negócio, autenticação, operações CRUD e aplicações seguindo padrões de arquitetura como MVC. No frontend, utilizo React.js e JavaScript, além de HTML, CSS, Bootstrap e Tailwind CSS, para construir interfaces dinâmicas e integradas aos serviços do backend.</p>
             </div>
             <div className="about-card__column">
-              <p className="p-text">Sou apaixonado por tecnologia e programação e tenho como principal objetivo atuar como desenvolvedor Full Stack, criando aplicações web completas, desde o desenvolvimento do backend até a construção de interfaces modernas e responsivas.</p>
-              <p className="p-text">Também possuo conhecimentos em bancos de dados, principalmente MySQL e PostgreSQL, além de experiência com APIs REST, Git, Docker, Postman, deploy, NeuronAI (para desenvolvimento de IA com PHP) e ferramentas como Render, Neon DB e hospedagem compartilhada Locaweb</p>
-              <p className="p-text">Este site foi desenvolvido em React e funciona como meu portfólio, onde apresento alguns dos principais projetos que desenvolvi durante minha jornada de aprendizado e evolução como desenvolvedor.</p>
+              <p className="p-text">Também possuo conhecimentos em bancos de dados relacionais, principalmente MySQL e PostgreSQL, além de ferramentas e tecnologias como Git, Docker e Postman. Tenho experiência com publicação e hospedagem de aplicações, utilizando plataformas como Render, Vercel, Neon DB, hospedagem compartilhada Locaweb e SAN Internet. Também venho explorando o desenvolvimento de soluções com inteligência artificial utilizando NeuronAI em PHP.</p>
+              <p className="p-text">Atualmente, estou aprofundando meus conhecimentos no desenvolvimento Full Stack, buscando evoluir constantemente em boas práticas de programação, arquitetura de software, segurança e construção de sistemas bem estruturados.</p>
+              <p className="p-text">Este portfólio foi desenvolvido com React.js e reúne alguns dos principais projetos que construí ao longo da minha trajetória, incluindo projetos pessoais e trabalhos realizados como freelancer, alguns deles publicados em produção.</p>
             </div>
 </div>
         </section>
